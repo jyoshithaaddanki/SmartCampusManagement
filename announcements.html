@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Announcements</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div class="dashboard">
+
+        <header class="dashboard-header">
+            <div>
+                <h1>Smart Campus</h1>
+                <p>Announcements</p>
+            </div>
+
+            <a href="dashboard.html" class="back-btn">
+                Dashboard
+            </a>
+        </header>
+
+        <main class="dashboard-content">
+
+            <h2>Campus Announcements 📢</h2>
+
+            <div class="student-form">
+
+                <h3>Create Announcement</h3>
+
+                <form id="announcementForm">
+
+                    <input
+                        type="text"
+                        id="announcementTitle"
+                        placeholder="Announcement Title"
+                        required
+                    >
+
+                    <textarea
+                        id="announcementMessage"
+                        placeholder="Enter announcement details"
+                        rows="5"
+                        required
+                    ></textarea>
+
+                    <button type="submit">
+                        Post Announcement
+                    </button>
+
+                </form>
+
+                <p id="announcementMessageStatus"></p>
+
+            </div>
+
+
+            <div class="student-list">
+
+                <h3>Posted Announcements</h3>
+
+                <div id="announcementList">
+                </div>
+
+            </div>
+
+        </main>
+
+    </div>
+
+    <script type="module" src="js/announcements.js"></script>
+
+</body>
+</html>
