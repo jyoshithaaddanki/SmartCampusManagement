@@ -1,0 +1,5 @@
+{
+  "projects": {
+    "default": "smartcampusmanagement-5bd8f"
+  }
+}
